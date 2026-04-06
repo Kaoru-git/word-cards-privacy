@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Word Cards</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.7;
+      color: #202124;
+      background: #f8f9fa;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: white;
+      padding: 48px;
+      border-radius: 12px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+    h1 {
+      font-size: 28px;
+      margin-bottom: 8px;
+      color: #c8a050;
+    }
+    .subtitle {
+      font-size: 14px;
+      color: #5f6368;
+      margin-bottom: 32px;
+    }
+    h2 {
+      font-size: 20px;
+      margin-top: 32px;
+      margin-bottom: 12px;
+      color: #202124;
+    }
+    p, li {
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+    ul {
+      padding-left: 24px;
+      margin-bottom: 16px;
+    }
+    .lang-switch {
+      text-align: right;
+      margin-bottom: 24px;
+    }
+    .lang-switch a {
+      color: #c8a050;
+      text-decoration: none;
+      font-size: 14px;
+      padding: 4px 12px;
+      border: 1px solid #c8a050;
+      border-radius: 16px;
+    }
+    .lang-switch a:hover {
+      background: #fdf6e3;
+    }
+    .section-ja { display: none; }
+    .contact {
+      background: #f1f3f4;
+      padding: 16px;
+      border-radius: 8px;
+      margin-top: 24px;
+    }
+    .effective-date {
+      font-size: 13px;
+      color: #5f6368;
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="lang-switch">
+      <a href="#" onclick="toggleLang(); return false;" id="lang-toggle">日本語で読む</a>
+    </div>
+
+    <!-- English -->
+    <div id="section-en" class="section-en">
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">Word Cards — Etymology Trading Cards — Chrome Extension</p>
+
+      <h2>Overview</h2>
+      <p>Word Cards is a Chrome extension that lets you collect etymology trading cards by double-clicking words on any webpage. This privacy policy explains what data the extension accesses, how it is used, and how it is protected.</p>
+
+      <h2>Data We Access</h2>
+      <p>The extension accesses the following data:</p>
+      <ul>
+        <li><strong>Wiktionary API</strong> — to fetch etymology information for words (public API, no authentication required)</li>
+        <li><strong>Selected text on webpages</strong> — to detect which word you double-clicked</li>
+      </ul>
+      <p>The extension only processes the specific word you double-click. It does not read, scan, or process any other content on the page.</p>
+
+      <h2>Data We Store</h2>
+      <p>The following data is stored locally on your device using <code>chrome.storage.local</code>:</p>
+      <ul>
+        <li>Your card collection (word, etymology data, rarity, timestamps)</li>
+        <li>Collection statistics (total cards, rarity counts)</li>
+        <li>Extension settings</li>
+      </ul>
+
+      <h2>Data We Do NOT Collect or Share</h2>
+      <ul>
+        <li>We do <strong>not</strong> send any personal data to external servers</li>
+        <li>We do <strong>not</strong> collect analytics or usage statistics</li>
+        <li>We do <strong>not</strong> track your browsing activity</li>
+        <li>We do <strong>not</strong> share any user data with third parties</li>
+        <li>We do <strong>not</strong> use your data for advertising or profiling</li>
+      </ul>
+      <p>The only network request the extension makes is to the Wiktionary API (en.wiktionary.org) to fetch publicly available etymology data.</p>
+
+      <h2>Permissions</h2>
+      <ul>
+        <li><strong>storage</strong> — to save your card collection and settings locally on your device</li>
+        <li><strong>tabs</strong> — to open the Lingual Atlas view in a new browser tab</li>
+        <li><strong>host_permissions (en.wiktionary.org)</strong> — to fetch etymology data from the Wiktionary API for Normal-tier cards</li>
+        <li><strong>content_scripts (all_urls)</strong> — to detect double-click events on any webpage so you can collect cards from any site</li>
+      </ul>
+
+      <h2>Data Retention</h2>
+      <p>Your card collection is stored only in your browser's local storage. Uninstalling the extension removes all stored data. There is no cloud backup or sync.</p>
+
+      <h2>Changes to This Policy</h2>
+      <p>We may update this privacy policy from time to time. Changes will be reflected on this page with an updated effective date.</p>
+
+      <div class="contact">
+        <strong>Contact</strong><br>
+        If you have questions about this privacy policy, please open an issue on our <a href="https://github.com/tabatakaoru" target="_blank">GitHub</a>.
+      </div>
+
+      <p class="effective-date">Effective date: April 6, 2026</p>
+    </div>
+
+    <!-- Japanese -->
+    <div id="section-ja" class="section-ja">
+      <h1>プライバシーポリシー</h1>
+      <p class="subtitle">Word Cards — 語源トレーディングカード — Chrome 拡張機能</p>
+
+      <h2>概要</h2>
+      <p>Word Cards は、ウェブページ上の単語をダブルクリックして語源トレーディングカードを集める Chrome 拡張機能です。本プライバシーポリシーでは、拡張機能がアクセスするデータ、その使用方法、保護方法について説明します。</p>
+
+      <h2>アクセスするデータ</h2>
+      <p>本拡張機能は以下のデータにアクセスします：</p>
+      <ul>
+        <li><strong>Wiktionary API</strong> — 単語の語源情報を取得（公開API、認証不要）</li>
+        <li><strong>ウェブページ上の選択テキスト</strong> — ダブルクリックした単語を検出</li>
+      </ul>
+      <p>拡張機能はダブルクリックした特定の単語のみを処理します。ページ上の他のコンテンツの読み取り、スキャン、処理は一切行いません。</p>
+
+      <h2>保存するデータ</h2>
+      <p>以下のデータが <code>chrome.storage.local</code> を使用してデバイス上にローカル保存されます：</p>
+      <ul>
+        <li>カードコレクション（単語、語源データ、レアリティ、タイムスタンプ）</li>
+        <li>コレクション統計（総カード数、レアリティ別カウント）</li>
+        <li>拡張機能の設定</li>
+      </ul>
+
+      <h2>収集・共有しないデータ</h2>
+      <ul>
+        <li>個人データの外部サーバーへの送信は<strong>一切行いません</strong></li>
+        <li>アナリティクスや使用統計の収集は<strong>行いません</strong></li>
+        <li>ブラウジング活動の追跡は<strong>行いません</strong></li>
+        <li>ユーザーデータの第三者への共有は<strong>行いません</strong></li>
+        <li>広告やプロファイリングへのデータ使用は<strong>行いません</strong></li>
+      </ul>
+      <p>拡張機能が行う唯一のネットワークリクエストは、公開されている語源データを取得するための Wiktionary API（en.wiktionary.org）へのアクセスです。</p>
+
+      <h2>権限</h2>
+      <ul>
+        <li><strong>storage</strong> — カードコレクションと設定をデバイス上にローカル保存</li>
+        <li><strong>tabs</strong> — Lingual Atlas を新しいブラウザタブで開く</li>
+        <li><strong>host_permissions（en.wiktionary.org）</strong> — Normal ティアカードの語源データを Wiktionary API から取得</li>
+        <li><strong>content_scripts（all_urls）</strong> — 任意のウェブページでダブルクリックイベントを検出し、どのサイトからでもカードを収集可能に</li>
+      </ul>
+
+      <h2>データの保持</h2>
+      <p>カードコレクションはブラウザのローカルストレージにのみ保存されます。拡張機能をアンインストールすると、保存されたすべてのデータが削除されます。クラウドバックアップや同期はありません。</p>
+
+      <h2>本ポリシーの変更</h2>
+      <p>本プライバシーポリシーは随時更新される場合があります。変更は、更新された発効日とともに本ページに反映されます。</p>
+
+      <div class="contact">
+        <strong>お問い合わせ</strong><br>
+        本プライバシーポリシーについてご質問がある場合は、<a href="https://github.com/tabatakaoru" target="_blank">GitHub</a> で Issue を作成してください。
+      </div>
+
+      <p class="effective-date">発効日：2026年4月6日</p>
+    </div>
+  </div>
+
+  <script>
+    function toggleLang() {
+      const en = document.getElementById('section-en');
+      const ja = document.getElementById('section-ja');
+      const toggle = document.getElementById('lang-toggle');
+      if (en.style.display === 'none') {
+        en.style.display = 'block';
+        ja.style.display = 'none';
+        toggle.textContent = '日本語で読む';
+      } else {
+        en.style.display = 'none';
+        ja.style.display = 'block';
+        toggle.textContent = 'Read in English';
+      }
+    }
+  </script>
+</body>
+</html>
